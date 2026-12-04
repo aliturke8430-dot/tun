@@ -37,4 +37,4 @@ install -m 755 "$TMP/kariz-panel" /usr/local/bin/kariz-panel
 
 echo "Kariz installed successfully"
 
-/usr/local/bin/kariz-manager --agent "$JOIN"
+KARIZ_NO_UPDATE_CHECK=1 /usr/local/bin/kariz-manager --agent "$JOIN"
